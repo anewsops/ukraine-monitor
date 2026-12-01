@@ -142,6 +142,12 @@ CLAUDE_MODEL = "claude-haiku-5-5"
 SUMMARIZE_ENGLISH = False  # True = ALSO write short summaries of English stories (costs more)
 MAX_NEW_SUMMARIES = 80     # cap per hourly run, to keep costs predictable
 
+# WEEKLY EMAIL: your Buttondown username (buttondown.com). Leave "" to hide the signup box.
+BUTTONDOWN_USERNAME = ""
+
+# ASK AI: the web address of your Cloudflare Worker (see README). Leave "" to hide the box.
+ASK_AI_URL = ""
+
 # TERRITORY MAP
 # Front-line history from DeepState (Ukrainian open-source mapping group), one map per month,
 # drawn over region borders from geoBoundaries (open data). Set to False to skip the map.
@@ -583,6 +589,7 @@ def build():
         "official": official,
         "problems": problems,
         "map": territory_map,      # written to its own file, map.json, because it's large
+        "config": {"newsletter": BUTTONDOWN_USERNAME.strip(), "ask_url": ASK_AI_URL.strip()},
     }
 
 
