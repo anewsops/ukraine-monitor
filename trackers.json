@@ -1,0 +1,108 @@
+{
+  "_how_to_edit": "This file holds everything on the site that does NOT come from live feeds: the situation line, quick history, casualty numbers, territory numbers and timeline. Edit a number, its 'asof' date and its source together. Keep JSON valid: double quotes, commas between items, no comma after the last item.",
+
+  "site_title": "Russia–Ukraine Monitor",
+  "tagline": "Government actions, strikes, meetings and coverage from Kyiv, Moscow, Washington and the neighbors, updated every hour.",
+
+  "situation": {
+    "asof": "Nov 30, 2026",
+    "text": "US-brokered talks continue with no ceasefire. US, Russian and Ukrainian delegations met in Abu Dhabi on Nov 10–11; US envoys Steve Witkoff and Jared Kushner then met Putin in Moscow and Zelensky in Dublin on Nov 12. The talks produced agreement in principle on a large prisoner exchange and a plan for European representatives to join the next round, but no peace deal. Moscow still demands Ukraine withdraw from all of Donbas. UN monitors say more civilians were killed in the first ten months of 2026 than in all of 2025.",
+    "sources": [
+      ["AP, Nov 12", "https://www.ajc.com/news/2026/11/us-envoys-meet-with-putin-in-moscow-on-ukraine-talks-then-see-zelenskyy-in-dublin/"],
+      ["AFP via Hürriyet", "https://www.hurriyetdailynews.com/europe-to-join-next-ukraine-talks-us-envoy-says-229340"],
+      ["Ukrainska Pravda / UN HRMMU", "https://www.pravda.com.ua/eng/news/2026/11/17/8063349/"]
+    ]
+  },
+
+  "history": [
+    {"years": "2014–21", "name": "Crimea & Donbas",
+     "text": "After the Euromaidan protests ousted President Viktor Yanukovych in February 2014, Russia annexed Crimea and backed armed separatists in Donetsk and Luhansk. The Minsk agreements slowed the fighting in the east but never ended it."},
+    {"years": "2022", "name": "Full-scale invasion",
+     "text": "On Feb 24, 2022 Russia invaded from the north, east and south. The push on Kyiv was repelled by April, and Russian withdrawals revealed atrocities in towns such as Bucha. At its peak in March, Russia held about 27% of Ukraine. Ukrainian counteroffensives retook most of Kharkiv region and Kherson city in the autumn, cutting Russian control to about 19%. In September Russia claimed to annex four Ukrainian regions."},
+    {"years": "2023", "name": "War of attrition",
+     "text": "The International Criminal Court issued an arrest warrant for Putin over the deportation of Ukrainian children (March). Russia captured Bakhmut (May), the Wagner group briefly mutinied (June), and the Kakhovka dam was destroyed (June). Ukraine's summer counteroffensive failed to break through Russian lines."},
+    {"years": "2024", "name": "Russian advances, Kursk",
+     "text": "Russia took Avdiivka (February) and kept pressing slowly through Donetsk region. In August Ukraine launched a cross-border incursion into Russia's Kursk region. North Korean troops arrived to fight for Russia, and in November Russia first fired its Oreshnik intermediate-range missile."},
+    {"years": "2025", "name": "Trump's diplomacy",
+     "text": "Trump returned to office promising a quick deal. Highlights: the Oval Office clash with Zelensky (Feb 28), a US–Ukraine minerals deal (April), a Trump–Putin summit in Alaska (August), US sanctions on Rosneft and Lukoil (Oct 22), and a US peace plan revised in Geneva and Florida (November). The UN counted 2,514 civilians killed, the deadliest year since 2022, and Russia gained about 4,336 km², according to the DeepState mapping group."},
+    {"years": "2026", "name": "Talks under fire",
+     "text": "Trilateral talks in Abu Dhabi and Geneva (Jan–Feb) stalled over Russia's demand for all of Donbas. Russia struck Ukraine's energy grid all winter. Ukraine pushed back Russian lines for a net gain in April–May, while strikes on cities drove civilian casualties to record levels by mid-year. In October the US waived some sanctions and agreed to import Russian diesel. New talks in Abu Dhabi, Moscow and Dublin followed in November."}
+  ],
+
+  "casualties": {
+    "note": "Every figure here is contested. Both governments inflate the other side's losses and keep their own secret, so this section shows the best independent counts next to official claims, each labeled with who says it and when.",
+    "civilians": {
+      "headline": "17,994", "label": "civilians killed (UN-verified)",
+      "detail": "57,854 injured since Feb 2022. In Jan–Oct 2026, 2,957 were killed, 63% more casualties than the same period of 2025. These are verified minimums; the true toll is higher.",
+      "asof": "Oct 31, 2026", "source": ["UN Human Rights Monitoring Mission (HRMMU)", "https://www.pravda.com.ua/eng/news/2026/11/17/8063349/"]
+    },
+    "russia": [
+      {"value": "282,993", "what": "soldiers killed, confirmed by name", "who": "Mediazona & BBC Russian (independent)", "asof": "Oct 23, 2026", "url": "https://kyivindependent.com/almost-283-000-russian-soldiers-killed-in-ukraine-identified-by-media-investigation-2/"},
+      {"value": "700,000+", "what": "estimated total deaths, from leaked Russian death registries", "who": "Mediazona (independent estimate)", "asof": "Fall 2026", "url": "https://zona.media/translate/2022/05/20/casualties_eng"},
+      {"value": "~1.2M", "what": "killed, wounded and missing", "who": "CSIS (US think tank)", "asof": "End of 2025", "url": "https://meduza.io/en/feature/2026/01/29/russia-s-military-losses-in-ukraine-surpass-any-major-power-since-wwii-yet-re-deployed-wounded-obscure-the-true-toll"},
+      {"value": "1,625,420", "what": "killed and wounded, Ukraine's claim (not verifiable)", "who": "Ukraine's General Staff", "asof": "Nov 16, 2026", "url": "https://mod.gov.ua/en/news/total-russian-combat-losses-in-ukraine-as-of-november-16-2026"}
+    ],
+    "ukraine": [
+      {"value": "55,000+", "what": "soldiers killed, plus many missing (official)", "who": "President Zelensky", "asof": "Feb 2026", "url": "https://meduza.io/en/news/2026/02/05/zelensky-says-55-000-ukrainian-soldiers-have-died-in-the-full-scale-war-with-russia-open-source-data-suggests-a-higher-toll"},
+      {"value": "100–140K", "what": "estimated killed in action", "who": "CSIS (US think tank)", "asof": "Through Dec 2025", "url": "https://kyivindependent.com/general-staff-russia-has-lost-1-618-920-troops-in-ukraine-since-feb-24-2022/"},
+      {"value": "500–600K", "what": "estimated killed, wounded and missing", "who": "CSIS (US think tank)", "asof": "Through Dec 2025", "url": "https://kyivindependent.com/general-staff-russia-has-lost-1-618-920-troops-in-ukraine-since-feb-24-2022/"}
+    ]
+  },
+
+  "territory": {
+    "headline_pct": 19.0,
+    "headline_label": "of Ukraine under Russian control, including Crimea (about 114,400 km²)",
+    "asof": "Aug 2026", "source": ["ISW data via Kyiv Post", "https://www.kyivpost.com/analysis/58045"],
+    "history": [
+      {"label": "Mar 2022 · peak of invasion", "pct": 27.0, "src": "https://www.aljazeera.com/news/2026/2/24/mapping-russian-attacks-and-territorial-gains-across-ukraine"},
+      {"label": "Nov 2022 · after counteroffensives", "pct": 19.0, "src": "https://www.aljazeera.com/news/2026/2/24/mapping-russian-attacks-and-territorial-gains-across-ukraine"},
+      {"label": "Feb 2026 · 4-year mark (ISW)", "pct": 19.4, "src": "https://inshorts.com/en/news/russia-controls-19-4--of-ukrainian-territory-after-4-yrs-of-war--report-1771852663527"},
+      {"label": "Apr 2026 · DeepState via Reuters", "pct": 19.35, "src": "https://aapnews.aap.com.au/news/russia-has-taken-1700-square-km-of-ukraine-in-2026"},
+      {"label": "Aug 2026 · ISW via Kyiv Post", "pct": 19.0, "src": "https://www.kyivpost.com/analysis/58045"}
+    ],
+    "regions": [
+      {"name": "Crimea", "pct": 100, "note": "annexed 2014"},
+      {"name": "Donetsk", "pct": 78.1, "note": "DeepState, Jan 1 2026"},
+      {"name": "Kherson", "pct": 69, "note": "ISW via Kyiv Post, Aug 2026"}
+    ],
+    "changes": [
+      "2025: Russia gained 4,336 km², about 0.72% of Ukraine (DeepState).",
+      "Apr–May 2026: Russia lost more ground than it took, a net loss of about 400 km², its first monthly net losses in years (study cited by the Irish Times).",
+      "2026 claims differ sharply: by April, Russia's top general claimed 1,700 km² taken this year, while pro-Ukrainian maps showed about 600 km²."
+    ],
+    "live_maps": [
+      ["DeepState live map (Ukrainian OSINT group)", "https://deepstatemap.live/en"],
+      ["ISW interactive map (US think tank)", "https://understandingwar.org/"]
+    ]
+  },
+
+  "timeline": [
+    {"date": "2014-02-22", "cat": "politics", "text": "Yanukovych flees Kyiv after the Euromaidan protests."},
+    {"date": "2014-03-18", "cat": "war", "text": "Russia annexes Crimea; fighting begins in Donbas weeks later."},
+    {"date": "2022-02-24", "cat": "war", "text": "Russia launches its full-scale invasion."},
+    {"date": "2022-04", "cat": "war", "text": "Russian forces withdraw from the Kyiv region; Bucha killings come to light."},
+    {"date": "2022-09-30", "cat": "politics", "text": "Russia claims to annex Donetsk, Luhansk, Zaporizhzhia and Kherson regions."},
+    {"date": "2022-11-11", "cat": "war", "text": "Ukraine retakes Kherson city."},
+    {"date": "2023-03-17", "cat": "politics", "text": "ICC issues an arrest warrant for Putin over deported Ukrainian children."},
+    {"date": "2023-05-20", "cat": "war", "text": "Russia claims Bakhmut after months of fighting."},
+    {"date": "2023-06-24", "cat": "politics", "text": "Wagner mutiny; mercenaries march toward Moscow before standing down."},
+    {"date": "2024-02-17", "cat": "war", "text": "Ukraine withdraws from Avdiivka."},
+    {"date": "2024-08-06", "cat": "war", "text": "Ukraine launches its incursion into Russia's Kursk region."},
+    {"date": "2024-11-21", "cat": "war", "text": "Russia fires the Oreshnik missile for the first time, at Dnipro."},
+    {"date": "2025-02-28", "cat": "us", "text": "Trump and Zelensky clash publicly in the Oval Office."},
+    {"date": "2025-04-30", "cat": "us", "text": "US and Ukraine sign a minerals and reconstruction-fund deal."},
+    {"date": "2025-08-15", "cat": "us", "text": "Trump and Putin meet in Alaska, the first US–Russia summit of the war."},
+    {"date": "2025-10-22", "cat": "us", "text": "US sanctions Rosneft and Lukoil, Russia's two biggest oil companies.", "src": "https://www.aljazeera.com/news/2025/12/11/russia-ukraine-war-list-of-key-events-day-1386"},
+    {"date": "2025-11-30", "cat": "diplomacy", "text": "US and Ukrainian delegations, led by Rubio and Umerov, hold peace-plan talks in Florida.", "src": "https://www.npr.org/2025/11/30/nx-s1-5625473/rubio-witkoff-ukraine-negotiators-florida-deal"},
+    {"date": "2025-12-28", "cat": "us", "text": "Trump hosts Zelensky at Mar-a-Lago and says the sides are 'closer than ever'.", "src": "https://www.npr.org/2025/12/28/nx-s1-5659700/zelenskyy-meets-trump-efforts-end-russia-ukraine-war-elusive"},
+    {"date": "2026-01-12", "cat": "civilians", "text": "UN: 2025 was the deadliest year for civilians since 2022.", "src": "https://ukraine.un.org/en/node/308241"},
+    {"date": "2026-01", "cat": "diplomacy", "text": "Russian, Ukrainian and US negotiators meet in Abu Dhabi, then Geneva; Moscow demands all of Donbas.", "src": "https://www.channelstv.com/?p=1004215"},
+    {"date": "2026-02-04", "cat": "politics", "text": "Zelensky says at least 55,000 Ukrainian soldiers have been killed.", "src": "https://meduza.io/en/news/2026/02/05/zelensky-says-55-000-ukrainian-soldiers-have-died-in-the-full-scale-war-with-russia-open-source-data-suggests-a-higher-toll"},
+    {"date": "2026-05", "cat": "war", "text": "Russia ends April–May with a net territorial loss of about 400 km².", "src": "https://www.irishtimes.com/world/europe/2026/07/01/troop-casualties-in-ukraine-war-top-2-million-study-finds/"},
+    {"date": "2026-06-29", "cat": "civilians", "text": "UN report details systematic winter strikes on Ukraine's energy grid.", "src": "https://ukraine.un.org/en/node/318395"},
+    {"date": "2026-07", "cat": "civilians", "text": "July brings the most civilian casualties of any month since March 2022.", "src": "https://news.un.org/en/story/2026/08/1168134"},
+    {"date": "2026-10", "cat": "us", "text": "US waives some sanctions and agrees to import Russian diesel.", "src": "https://www.nprillinois.org/2026-11-12/u-s-envoys-meet-with-putin-in-moscow-on-ukraine-talks-then-see-zelenskyy-in-dublin"},
+    {"date": "2026-11-10", "cat": "diplomacy", "text": "Trilateral US–Russia–Ukraine talks resume in Abu Dhabi.", "src": "https://www.goodmorningamerica.com/news/story/russia-ukraine-us-meet-abu-dhabi-talks-trump-137970621"},
+    {"date": "2026-11-12", "cat": "diplomacy", "text": "Witkoff and Kushner meet Putin in Moscow, then Zelensky in Dublin; deal in principle on a major prisoner swap.", "src": "https://www.hurriyetdailynews.com/europe-to-join-next-ukraine-talks-us-envoy-says-229340"}
+  ]
+}
