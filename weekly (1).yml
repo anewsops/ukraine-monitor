@@ -1,0 +1,25 @@
+# Writes the weekly email briefing every Monday and sends it through Buttondown.
+# "23 13 * * 1" = Mondays at 13:23 UTC (8:23 a.m. New York time in winter).
+# The "Run workflow" button on the Actions tab lets you test it anytime.
+
+name: Weekly email
+
+on:
+  schedule:
+    - cron: "23 13 * * 1"
+  workflow_dispatch:
+
+jobs:
+  send-briefing:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Write and send the briefing
+        run: python weekly_email.py
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          BUTTONDOWN_API_KEY: ${{ secrets.BUTTONDOWN_API_KEY }}
+          SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
